@@ -1,0 +1,9 @@
+# gerados por build.py
+/*.html
+/robots.txt
+/sitemap.xml
+# pacotes, cache e segredos
+*.zip
+__pycache__/
+node_modules/
+.env*
