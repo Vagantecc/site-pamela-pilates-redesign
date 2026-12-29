@@ -1,5 +1,6 @@
 # gerados por build.py
 /*.html
+!/v2.html
 /robots.txt
 /sitemap.xml
 # pacotes, cache e segredos

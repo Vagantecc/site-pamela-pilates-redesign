@@ -8,3 +8,12 @@ Site estático. As páginas `.html` e o `robots.txt` não ficam no repositório:
 - Medição: cada clique envia `clique_whatsapp` ou `clique_mapa` ao `dataLayer`, com a origem do botão. Falta instalar GTM ou GA4.
 - Galeria do espaço: lista `GALERIA` no `build.py`; as fotos ficam em `img/`.
 - Rolagem suave: `lenis.min.js` 1.1.20 (licença MIT, darkroom.engineering), só em computadores.
+
+## Versão 2 (v2.html)
+
+Palco contínuo com rolagem infinita, na linha de pear.no: figuras recortadas sobre campos de cor, retícula de impressão que vira foto e cenas que se dissolvem uma na outra. A última cena leva de volta à primeira, nos dois sentidos.
+
+- `python3 build_v2.py` gera `v2.html` (e refaz a v1). Textos, horários, dúvidas e links vêm do `build.py`.
+- `v2/v2.js`: cenas, durações (`t`) e rolagem. `v2/v2.css`: visual. `v2/a` e `v2/b`: quadros recortados dos dois vídeos.
+- Sem WebGL, com redução de movimento, sem JavaScript ou com o celular deitado, vira uma página comum com todo o conteúdo.
+- Para usar a v2 como página inicial, renomeie `v2.html` para `index.html` na hospedagem.
